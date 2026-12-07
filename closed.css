@@ -1,0 +1,5 @@
+/* Shop vorübergehend geschlossen – zum Wiederöffnen closed.css/closed.js-Einbindung entfernen */
+#produkte .product-grid,.deal-section,#cartBtn{display:none!important}
+a[href*="buy.stripe"],.add-cart{pointer-events:none!important;background:#999!important;border-color:#999!important;cursor:not-allowed!important}
+.shop-closed-note{padding:48px 20px;text-align:center;background:#fff;border:1px solid #e5e5e5;border-radius:12px;font-size:17px;line-height:1.6;color:#333}
+.shop-closed-note strong{display:block;font-size:22px;margin-bottom:8px;color:#111}
